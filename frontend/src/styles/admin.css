@@ -1,0 +1,254 @@
+/* Admin Dashboard: KPI Cards, 14-Day GitHub Contribution Grid, Inventory & Order Tables */
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.admin-header h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.admin-header p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--fg-muted);
+}
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Top 4 KPI Cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 1040px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.kpi-card {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kpi-card.is-alert {
+  border-color: var(--attention-border);
+}
+
+.kpi-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--fg-muted);
+}
+
+.kpi-value {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--fg-default);
+  line-height: 1.2;
+}
+
+.kpi-value.kpi-green {
+  color: var(--success-fg);
+}
+
+.kpi-value.kpi-amber {
+  color: var(--attention-fg);
+}
+
+.kpi-sub {
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+/* GitHub 14-Day Contribution Grid (DESIGN.md Signature) */
+.heatmap-box {
+  margin-bottom: 20px;
+}
+
+.heatmap-inner {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.heatmap-cells {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.heatmap-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+}
+
+.heatmap-square {
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  border: 1px solid rgba(240, 246, 252, 0.08);
+  transition: transform 100ms ease;
+}
+
+.heatmap-square:hover {
+  transform: scale(1.1);
+  border-color: var(--fg-default);
+}
+
+.heatmap-square.is-today {
+  border: 1px solid var(--fg-default);
+}
+
+.heatmap-square.level-0 { background: var(--contrib-0); }
+.heatmap-square.level-1 { background: var(--contrib-1); }
+.heatmap-square.level-2 { background: var(--contrib-2); }
+.heatmap-square.level-3 { background: var(--contrib-3); }
+.heatmap-square.level-4 { background: var(--contrib-4); }
+
+.heatmap-day-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--fg-subtle);
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--fg-muted);
+}
+
+.legend-sq {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid rgba(240, 246, 252, 0.08);
+}
+
+/* Admin Section Tabs */
+.admin-tabs-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-default);
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+/* Data Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.gh-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.gh-table th {
+  text-align: left;
+  padding: 10px 14px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-default);
+  color: var(--fg-muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.gh-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-muted);
+  vertical-align: middle;
+}
+
+.gh-table tbody tr:hover {
+  background: rgba(21, 27, 35, 0.72);
+}
+
+.gh-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-product-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 240px;
+}
+
+.table-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-muted);
+  object-fit: cover;
+  background: var(--bg-subtle);
+  flex-shrink: 0;
+}
+
+.inline-num-input {
+  width: 82px;
+  height: 28px;
+  padding: 0 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.stock-edit-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.order-lines-compact {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.order-lines-compact strong {
+  color: var(--fg-default);
+  font-weight: 500;
+}

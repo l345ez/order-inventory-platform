@@ -1,0 +1,121 @@
+/* Centered GitHub-style Auth Page with Prominent One-Click Demo Cards */
+
+.auth-page {
+  max-width: 880px;
+  margin: 34px auto 48px;
+  padding: 0 20px;
+}
+
+.auth-hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.auth-hero h1 {
+  margin: 10px 0 6px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.auth-hero p {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 13px;
+}
+
+.demo-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+  .demo-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.demo-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.demo-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.demo-card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.demo-card p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--fg-muted);
+  line-height: 1.5;
+}
+
+.demo-creds {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-muted);
+  padding: 6px 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+}
+
+.auth-form-box {
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.auth-mode-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--border-muted);
+  background: var(--bg-subtle);
+}
+
+.auth-mode-tab {
+  height: 40px;
+  border: none;
+  background: transparent;
+  color: var(--fg-muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.auth-mode-tab.active {
+  color: var(--fg-default);
+  background: var(--bg-canvas);
+  border-bottom-color: var(--coral-indicator);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-error-banner {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--danger-subtle);
+  border: 1px solid var(--danger-border);
+  color: var(--danger-fg);
+  font-size: 12px;
+}

@@ -1,0 +1,56 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: keydesk-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-keydesk}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-keydesk_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-keydesk_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - keydesk_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-keydesk} -d ${POSTGRES_DB:-keydesk_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: keydesk-backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-keydesk}:${POSTGRES_PASSWORD:-keydesk_dev_password}@db:5432/${POSTGRES_DB:-keydesk_db}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-keydesk-docker-demo-secret-key-2026}
+      CORS_ORIGINS: http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000
+      AUTO_SEED_DEMO_DATA: "true"
+      PORT: "5000"
+    ports:
+      - "5000:5000"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:5000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: keydesk-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "3000:80"
+
+volumes:
+  keydesk_pg_data:

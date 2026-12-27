@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#151B23"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Isometric top plate of DockCore 11-in-1 Hub -->
+    <path d="M98 242 L262 174 L414 238 L250 306 Z" stroke="#E6EDF3" stroke-width="2.6"/>
+    <!-- Inner subtle chamfer line -->
+    <path d="M116 242 L262 182 L396 238 L250 298 Z" stroke="#6E7681" stroke-width="1.4"/>
+    <!-- Subtle ventilation grooves on top -->
+    <path d="M210 218 L272 244 M228 210 L290 236 M246 202 L308 228" stroke="#6E7681" stroke-width="1.3"/>
+    <!-- Left front face (ports face) -->
+    <path d="M98 242 L98 278 L250 342 L250 306" stroke="#E6EDF3" stroke-width="2.6"/>
+    <!-- Right side face -->
+    <path d="M250 342 L414 274 L414 238" stroke="#E6EDF3" stroke-width="2.6"/>
+    <!-- SD card slot -->
+    <path d="M118 265 L144 276 L144 282 L118 271 Z" stroke="#E6EDF3" stroke-width="1.8"/>
+    <!-- Dual USB-C ports -->
+    <rect x="158" y="280" width="16" height="7" rx="3.5" transform="skewY(23)" stroke="#E6EDF3" stroke-width="1.8"/>
+    <rect x="182" y="280" width="16" height="7" rx="3.5" transform="skewY(23)" stroke="#E6EDF3" stroke-width="1.8"/>
+    <!-- Dual USB-A ports -->
+    <path d="M206 301 L226 309 L226 318 L206 310 Z" stroke="#E6EDF3" stroke-width="1.8"/>
+    <path d="M210 306 L222 311" stroke="#6E7681" stroke-width="1.3"/>
+    <!-- Rear HDMI / Ethernet subtle ports on right side -->
+    <path d="M286 309 L312 298 L312 308 L286 319 Z" stroke="#6E7681" stroke-width="1.6"/>
+    <path d="M326 292 L352 281 L352 291 L326 302 Z" stroke="#6E7681" stroke-width="1.6"/>
+    <!-- Audio jack circle -->
+    <circle cx="378" cy="274" r="5" stroke="#E6EDF3" stroke-width="1.8"/>
+    <!-- Host Thunderbolt tether cable curving out right -->
+    <path d="M362 212 C398 192, 422 198, 434 216" stroke="#E6EDF3" stroke-width="2.2"/>
+    <!-- Subtle green power LED dot -->
+    <circle cx="240" cy="321" r="3.4" fill="#3FB950"/>
+  </g>
+</svg>

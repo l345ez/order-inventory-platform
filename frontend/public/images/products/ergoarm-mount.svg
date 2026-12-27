@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#151B23"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Desk C-clamp base on right -->
+    <path d="M332 344 L406 344 L406 364 L350 364 L350 398 L406 398 L406 414 L332 414 Z" stroke="#E6EDF3" stroke-width="2.5"/>
+    <!-- Clamp screw -->
+    <line x1="378" y1="382" x2="378" y2="432" stroke="#6E7681" stroke-width="2"/>
+    <line x1="364" y1="432" x2="392" y2="432" stroke="#E6EDF3" stroke-width="2.3"/>
+    <!-- Base swivel column -->
+    <rect x="344" y="294" width="38" height="50" rx="4" stroke="#E6EDF3" stroke-width="2.5"/>
+    <line x1="354" y1="302" x2="354" y2="338" stroke="#6E7681" stroke-width="1.4"/>
+    <!-- Lower articulated arm -->
+    <path d="M344 316 L246 266 L256 244 L354 294" fill="#151B23" stroke="#E6EDF3" stroke-width="2.5"/>
+    <line x1="258" y1="258" x2="344" y2="302" stroke="#6E7681" stroke-width="1.4"/>
+    <!-- Elbow pivot joint -->
+    <circle cx="242" cy="252" r="18" fill="#151B23" stroke="#E6EDF3" stroke-width="2.5"/>
+    <circle cx="242" cy="252" r="7" stroke="#6E7681" stroke-width="1.6"/>
+    <!-- Upper gas-spring arm -->
+    <path d="M236 236 L190 158 L212 146 L258 226" fill="#151B23" stroke="#E6EDF3" stroke-width="2.5"/>
+    <line x1="205" y1="158" x2="245" y2="226" stroke="#6E7681" stroke-width="1.4"/>
+    <!-- Upper tilt head -->
+    <circle cx="192" cy="148" r="14" fill="#151B23" stroke="#E6EDF3" stroke-width="2.4"/>
+    <!-- VESA mounting plate (isometric diamond/square) -->
+    <path d="M114 108 L186 128 L174 206 L102 186 Z" fill="#151B23" stroke="#E6EDF3" stroke-width="2.6"/>
+    <!-- VESA 4 corner screw holes -->
+    <circle cx="126" cy="126" r="4" stroke="#6E7681" stroke-width="1.6"/>
+    <circle cx="170" cy="138" r="4" stroke="#6E7681" stroke-width="1.6"/>
+    <circle cx="116" cy="174" r="4" stroke="#6E7681" stroke-width="1.6"/>
+    <circle cx="160" cy="186" r="4" stroke="#6E7681" stroke-width="1.6"/>
+    <!-- Center VESA cutout -->
+    <path d="M134 146 L156 152 L152 172 L130 166 Z" stroke="#6E7681" stroke-width="1.4"/>
+    <!-- Subtle blue tension gauge dot -->
+    <circle cx="242" cy="252" r="3.4" fill="#4493F8"/>
+  </g>
+</svg>

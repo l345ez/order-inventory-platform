@@ -1,0 +1,66 @@
+/*
+ * KeyDesk Design Tokens — Inspired by GitHub Primer Dark (DESIGN.md)
+ * Tuned for Windows desktop browsers (Chrome / Edge 1280px - 1920px+)
+ * Author: Leo Zheng
+ */
+
+:root {
+  /* Core Surfaces */
+  --bg-canvas: #0d1117;
+  --bg-inset: #010409;
+  --bg-subtle: #151b23;
+  --bg-muted: #212830;
+  --bg-hover: #262c36;
+  --bg-overlay: #151b23;
+
+  /* Borders */
+  --border-default: #3d444d;
+  --border-muted: #2a313c;
+  --border-subtle: rgba(240, 246, 252, 0.1);
+
+  /* Foreground Typography */
+  --fg-default: #f0f6fc;
+  --fg-muted: #9198a1;
+  --fg-subtle: #6e7681;
+
+  /* Semantic Accents */
+  --accent-fg: #4493f8;
+  --accent-emphasis: #1f6feb;
+  --accent-subtle: rgba(56, 139, 253, 0.12);
+  --accent-border: rgba(68, 147, 248, 0.45);
+
+  --success-emphasis: #238636;
+  --success-hover: #2ea043;
+  --success-fg: #3fb950;
+  --success-subtle: rgba(46, 160, 67, 0.15);
+  --success-border: rgba(63, 185, 80, 0.4);
+
+  --attention-fg: #d29922;
+  --attention-subtle: rgba(187, 128, 9, 0.15);
+  --attention-border: rgba(210, 153, 34, 0.42);
+
+  --danger-fg: #f85149;
+  --danger-emphasis: #da3633;
+  --danger-subtle: rgba(248, 81, 73, 0.12);
+  --danger-border: rgba(248, 81, 73, 0.42);
+
+  --coral-indicator: #f78166;
+
+  /* GitHub 5-level Contribution Green Scale */
+  --contrib-0: #151b23;
+  --contrib-1: #033a16;
+  --contrib-2: #196c2e;
+  --contrib-3: #2ea043;
+  --contrib-4: #56d364;
+
+  /* Typography — Windows-optimized Segoe UI + Cascadia/Consolas */
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Spacing */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+
+  --container-max: 1320px;
+}

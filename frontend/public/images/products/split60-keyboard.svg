@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#151B23"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Connecting TRRS bridge cable between split halves -->
+    <path d="M224 206 C248 182, 286 184, 304 208" stroke="#6E7681" stroke-width="2.2"/>
+    <!-- LEFT HALF (tented isometric split 60%) -->
+    <g>
+      <path d="M78 248 L194 196 L248 286 L132 338 Z" stroke="#E6EDF3" stroke-width="2.5"/>
+      <path d="M78 248 L78 264 L132 354 L248 302 L248 286" stroke="#E6EDF3" stroke-width="2.2"/>
+      <!-- Left key grid rows -->
+      <path d="M100 250 L186 211 M112 270 L198 231 M124 290 L210 251 M136 310 L222 271" stroke="#6E7681" stroke-width="1.5"/>
+      <path d="M118 242 L154 302 M140 232 L176 292 M162 222 L198 282 M184 212 L220 272" stroke="#6E7681" stroke-width="1.5"/>
+      <!-- Outer keycap frame accent -->
+      <path d="M94 252 L190 209 L232 279 L136 322 Z" stroke="#E6EDF3" stroke-width="1.7"/>
+      <!-- Thumb cluster key -->
+      <path d="M204 294 L232 281 L240 294 L212 307 Z" stroke="#E6EDF3" stroke-width="1.8"/>
+    </g>
+    <!-- RIGHT HALF (angled opposite symmetrically) -->
+    <g>
+      <path d="M266 286 L320 196 L436 248 L382 338 Z" stroke="#E6EDF3" stroke-width="2.5"/>
+      <path d="M266 286 L266 302 L382 354 L436 264 L436 248" stroke="#E6EDF3" stroke-width="2.2"/>
+      <!-- Right key grid rows -->
+      <path d="M328 211 L414 250 M316 231 L402 270 M304 251 L390 290 M292 271 L378 310" stroke="#6E7681" stroke-width="1.5"/>
+      <path d="M396 242 L360 302 M374 232 L338 292 M352 222 L316 282 M330 212 L294 272" stroke="#6E7681" stroke-width="1.5"/>
+      <!-- Outer keycap frame -->
+      <path d="M324 209 L420 252 L378 322 L282 279 Z" stroke="#E6EDF3" stroke-width="1.7"/>
+      <!-- Thumb cluster key -->
+      <path d="M282 281 L310 294 L302 307 L274 294 Z" stroke="#E6EDF3" stroke-width="1.8"/>
+      <!-- Subtle amber LED indicator dot -->
+      <circle cx="322" cy="218" r="3.4" fill="#D29922"/>
+    </g>
+  </g>
+</svg>

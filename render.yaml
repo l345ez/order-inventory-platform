@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: keydesk-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: alembic upgrade head && python seed.py && gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 run:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: AUTO_SEED_DEMO_DATA
+        value: "true"
