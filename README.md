@@ -9,6 +9,11 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
+**Live Demo:** https://order-inventory-platform.vercel.app  
+**Interactive API Docs (Swagger):** https://keydesk-api-0clm.onrender.com/api/docs
+
+> **Note:** The backend is hosted on Render's free tier and spins down after inactivity—please allow **45–60 seconds** for the first request to wake the server.
+
 A full-stack **Retail Order & Inventory Management Platform** (**KeyDesk**) themed around a minimalist desktop digital peripherals store, built with a strict **layered Flask + SQLAlchemy + PostgreSQL** backend, a **Vite + React + TypeScript** frontend styled with modular pure CSS (GitHub Primer Dark), and an automated **Pytest** integration test suite.
 
 Designed around production retail commerce and warehouse operations—real-time stock badges and search/pagination, slide-over cart drawer with stock-limit guards, atomic row-locked checkout (`SELECT ... FOR UPDATE`) to prevent overselling, bcrypt + JWT role-based access control, verified customer reviews, and a merchant operations console with live KPIs, 14-day fulfillment activity heatmap, order status pipeline (`Pending -> Preparing -> Completed`), and one-click demo data reset.
@@ -340,7 +345,7 @@ Tests run automatically in **GitHub Actions** against a live **PostgreSQL 16** s
 ## Project Structure
 
 ```text
-Order&InventoryManagementPlatform/
+order-inventory-platform/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml                       # GitHub Actions CI (PostgreSQL 16 + Alembic + Pytest + Vite build)
